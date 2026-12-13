@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet of Living Curiosities</title>
+  <meta name="description" content="A naturalist's cabinet come to life: 19th-century plates from the Biodiversity Heritage Library, in motion." />
+  <meta name="theme-color" content="#1c1611" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='28' fill='%231c1611' stroke='%23c9a86a' stroke-width='3'/><circle cx='32' cy='32' r='12' fill='%23c9a86a'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Pinyon+Script&family=Mrs+Saint+Delafield&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+</head>
+<body class="is-intro">
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <!-- 1 · THE CABINET OPENS -->
+  <div id="intro" aria-label="Introduction montage">
+    <div class="intro-porthole" data-view="intro"></div>
+    <div class="intro-name" aria-live="off"></div>
+    <div class="intro-title">
+      <p class="eyebrow">Ex Musæo Naturæ · MDCCCLXXII</p>
+      <h1>Cabinet <i>of</i> Living Curiosities</h1>
+      <button class="enter" type="button">Open the cabinet</button>
+    </div>
+    <button class="skip" type="button">Skip</button>
+  </div>
+
+  <main id="page">
+    <!-- 2 · LIVING SPECIMENS -->
+    <section id="hero" aria-label="Living specimens">
+      <div class="hero-stage">
+        <header class="hero-head">
+          <p class="eyebrow">Plate the First</p>
+          <h2>Living Specimens</h2>
+        </header>
+        <figure class="hp hp-center" data-depth="0.05"><div class="plate" data-plate="6840907091"></div><figcaption>Strelitzia reginae</figcaption></figure>
+        <figure class="hp hp-bird" data-depth="0.35"><div class="plate" data-plate="48307512457"></div><figcaption>Trochilus polytmus</figcaption></figure>
+        <figure class="hp hp-morpho" data-depth="0.22"><div class="plate" data-plate="50026108121"></div><figcaption>Morpho menelaus</figcaption></figure>
+        <figure class="hp hp-fish" data-depth="0.28"><div class="plate" data-plate="48308049357"></div><figcaption>Rhinecanthus aculeatus</figcaption></figure>
+        <figure class="hp hp-beetle" data-depth="0.18"><div class="plate" data-plate="6008555660"></div><figcaption>Dynastes hercules</figcaption></figure>
+        <figure class="hp hp-jelly" data-depth="0.45"><div class="plate" data-plate="5980712221"></div><figcaption>Chrysaora cyclonota</figcaption></figure>
+        <p class="scroll-cue">Scroll · the specimens are restless</p>
+      </div>
+    </section>
+
+    <!-- 3 · THE DRAWERS -->
+    <section id="drawers" aria-label="The drawers">
+      <header class="section-head">
+        <p class="eyebrow">Plate the Second</p>
+        <h2>The Drawers</h2>
+        <p class="sub">Eight drawers, eight orders of creation. Linger to peek; click to look closer.</p>
+      </header>
+      <div class="cabinet"></div>
+    </section>
+
+    <!-- 4 · UNDER THE LENS -->
+    <section id="lens" aria-label="Under the lens">
+      <div class="lens-stage">
+        <header class="section-head dark">
+          <p class="eyebrow">Plate the Third</p>
+          <h2>Under the Lens</h2>
+        </header>
+        <div class="lens-plate" data-view="lens"></div>
+        <div class="lens-caption"><span class="latin"></span><span class="src"></span></div>
+        <div class="lens-hint">Move the glass</div>
+      </div>
+    </section>
+
+    <!-- 5 · THE CABINET CLOSES -->
+    <section id="outro" aria-label="The cabinet closes">
+      <div class="outro-stage">
+        <div class="outro-porthole" data-view="outro"></div>
+        <div class="signature">
+          <span class="finis">Finis</span>
+          <span class="sig">the Keeper of Curiosities</span>
+        </div>
+      </div>
+    </section>
+
+    <footer id="credits">
+      <p>All plates are public domain, courtesy of the <a href="https://www.biodiversitylibrary.org/" target="_blank" rel="noopener">Biodiversity Heritage Library</a> via <a href="https://www.flickr.com/photos/biodivlibrary/" target="_blank" rel="noopener">Flickr</a>.</p>
+      <details><summary>Index of plates</summary><ol class="index"></ol></details>
+    </footer>
+  </main>
+
+  <!-- deep-dive drawer gallery -->
+  <div id="deep" hidden>
+    <div class="deep-plate" data-view="deep"></div>
+    <div class="deep-caption"><span class="cat"></span><span class="latin"></span><span class="src"></span></div>
+    <div class="deep-nav"><button type="button" class="prev">Previous</button><button type="button" class="next">Next</button></div>
+    <button class="close" type="button">Close the drawer</button>
+  </div>
+
+  <div id="grain" aria-hidden="true"></div>
+  <button id="sound" type="button" aria-pressed="false">Sound <span>off</span></button>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

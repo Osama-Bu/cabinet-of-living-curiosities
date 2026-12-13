@@ -1,0 +1,10 @@
+{
+ "birds":      [["candidates.json","birds",[0,4,9,11,13,31,36,44,48,50,57,59,23]]],
+ "botanicals": [["candidates.json","botanicals",[0,3,5,16,20,26,39,45,50,51]],["candidates.json","birds",[55,53]],["cand2.json","maps",[5]]],
+ "insects":    [["candidates.json","insects",[1,5,9,22,23,26,29,34,39,51,57]]],
+ "fish":       [["candidates.json","fish",[0,10,13,19,20,21,24,26]],["candidates.json","celestial",[34,29]]],
+ "marine":     [["candidates.json","marine",[0,3,7,8,11,12,18,25,47]],["cand2.json","maps",[11,17,41]],["candidates.json","maps",[1]]],
+ "celestial":  [["cand2.json","celestial",[25,26]],["candidates.json","marine",[45,53,58]]],
+ "maps":       [["cand2.json","maps",[25,27,42,46,34]],["candidates.json","maps",[5,7,11]]],
+ "anatomy":    [["candidates.json","anatomy",[0,2,6,11,13,17,21,49,56]]]
+}
