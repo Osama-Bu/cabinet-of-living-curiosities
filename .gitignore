@@ -3,3 +3,24 @@ dist
 .DS_Store
 *.log
 scripts/_prev_*
+
+
+# --- added for GitHub upload ---
+node_modules/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.dart_tool/
+build/
+.next/
+.vs/
+.idea/
+.claude/
+*.mkv
+*.zip
+*.tar.gz
+nul
